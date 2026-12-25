@@ -2,82 +2,68 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Zentoiq builds mobile and web apps, SaaS, workflow automation and digital marketing. Florida, United States.">
-<style>body{margin:0}[hidden]{display:none!important}</style>
-<title>Zentoiq | Apps, automation and marketing</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@300;400;600&display=swap">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zentoiq | Apps, automation and digital marketing</title>
+<meta name="description" content="Zentoiq builds mobile and web apps, SaaS products, workflow automation and digital marketing for national and international clients.">
+<meta property="og:title" content="Zentoiq"><meta property="og:description" content="Zentoiq builds mobile and web apps, SaaS products, workflow automation and digital marketing for national and international clients."><meta property="og:type" content="website"><meta property="og:url" content="https://www.zentoiq.com/">
+<link rel="canonical" href="https://www.zentoiq.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%20aria-hidden%3D%22true%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%232450dc%22/%3E%3Cpath%20d%3D%22M9%2010h14L9%2022h14%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#170d1c;--deep:#0f0813;--lift:#26172e;--line:#4b3355;--ink:#fbf3f1;--soft:#cdbccb;--sand:#ffb996;--rose:#ff8fa3}
+:root{color-scheme:light;--ink:#0f172a;--soft:#475269;--line:#dde3ee;--pale:#f3f6fc;--blue:#2450dc;--deep:#0a1124}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--deep);z-index:9}
-h1,h2,h3{font-family:Sora,system-ui,sans-serif;font-weight:300;line-height:1.1;margin:0;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(32px,4.6vw,52px)}h3{font-size:23px;font-weight:400;line-height:1.25}
-p{margin:0;max-width:62ch}a{color:var(--sand)}
-:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
-.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.in{max-width:1240px;margin:auto;display:grid;gap:clamp(28px,4vw,52px)}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:28px 64px;align-items:end}
-.soft{color:var(--soft)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border-radius:99px;border:1px solid var(--sand);background:var(--sand);color:#2a1224;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
-.btn:hover{background:#ffd2ba}.btn.o{background:#170d1ccc;color:var(--ink);border-color:#a88aa0}.btn.o:hover{background:var(--lift)}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;background:#0f0813f2;display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:12px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-nav b{font:400 21px Sora,sans-serif}nav div{display:flex;align-items:center;gap:26px}nav div a:not(.btn){color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0}nav a:not(.btn):hover{color:var(--sand)}nav .btn{min-height:44px;padding:8px 20px;font-size:15px}
-#hero{position:relative;min-height:min(780px,88vh);background:linear-gradient(#0f0813,#2b1430 52%,#5a2742);display:flex;overflow:hidden}
-#hero canvas{position:absolute;inset:0;width:100%;height:100%}
-#hero .band{position:relative;width:100%;padding-block:clamp(40px,6vw,76px);pointer-events:none}#hero a{pointer-events:auto}
-#hero .in{gap:22px;justify-items:start}
-#hero h1{font-size:clamp(60px,14.5vw,190px);line-height:.95;letter-spacing:-.06em;margin-left:-.04em}
-#hero p{font-size:clamp(18px,2vw,22px);line-height:1.45;max-width:35ch}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.svc{border-top:1px solid var(--line)}
-.svc div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 40px;padding:26px 0;border-bottom:1px solid var(--line);transition:padding .3s,background .3s}
-.svc div:hover{padding-left:20px;background:var(--lift)}.svc h3{font-size:clamp(23px,2.7vw,32px);font-weight:300}
-.sand{background:var(--sand);color:#2a1224}.sand .fig{font:300 clamp(64px,9vw,120px)/1 Sora,sans-serif;letter-spacing:-.05em}
-.figs{display:flex;flex-wrap:wrap;gap:16px 56px}
-.tabs{display:flex;flex-wrap:wrap;gap:10px}.tabs button{min-height:44px;padding:8px 20px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
-.tabs button:hover{border-color:var(--sand)}.tabs [aria-pressed=true]{background:var(--ink);color:#2a1224;border-color:var(--ink)}
-.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px}
-.feat article{background:var(--lift);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}.feat svg{display:block;width:100%;height:auto;background:#3a2143}
-.feat .t{padding:24px 24px 28px;display:grid;gap:10px;align-content:start}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:34px 28px}
-.steps svg{width:100%;height:74px;display:block;margin-bottom:14px}
-.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:30px 40px}.stack h3{font-size:19px;margin-bottom:6px;color:var(--sand)}
-details{border-bottom:1px solid var(--line)}summary{list-style:none;cursor:pointer;padding:20px 0;font:400 20px/1.35 Sora,sans-serif;display:flex;justify-content:space-between;gap:20px}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--sand);font-size:26px;line-height:1}details[open] summary::after{content:"\2212"}details p{padding-bottom:22px;color:var(--soft)}
-fieldset{border:0;margin:0;padding:0}legend,label.l{font-weight:600;margin-bottom:12px;padding:0;display:block}
-.pick{display:flex;flex-wrap:wrap;gap:10px}.pick label{position:relative;display:flex;align-items:center;min-height:46px;padding:8px 18px;border:1px solid #8d6d88;border-radius:99px;cursor:pointer}.pick input{position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:pointer}.pick label:has(:checked){background:var(--sand);color:#2a1224;border-color:var(--sand)}.pick label:has(:focus-visible){outline:3px solid var(--sand);outline-offset:3px}
-textarea,.f input{width:100%;border-radius:14px;border:1px solid #8d6d88;background:var(--deep);color:var(--ink);font:16px/1.5 Inter,sans-serif;padding:14px}
-textarea{min-height:120px;display:block}.f input{min-height:50px}form{display:grid;gap:24px}.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px}label.l{margin-bottom:8px}.trap{position:absolute;left:-9999px}#out{background:var(--deep);border-radius:14px;padding:18px 20px;max-width:none}.btn:disabled{opacity:.6;cursor:wait}
-footer{background:var(--deep)}footer .in{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));font-size:15px}
-@media(max-width:760px){nav div a:not(.btn){display:none}.svc div{grid-template-columns:1fr}}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:600;line-height:1.15;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(32px,4vw,48px);line-height:1.1}h2{font-size:clamp(25px,2.6vw,33px)}h3{font-size:18px;line-height:1.3;letter-spacing:-.01em}
+p{margin:0;max-width:62ch;text-wrap:pretty}a{color:var(--blue)}
+:focus-visible{outline:3px solid #7ea0ff;outline-offset:2px}
+.band{padding:clamp(48px,6vw,76px) max(5vw,20px)}
+.in{max-width:1120px;margin:auto;display:grid;gap:32px}
+.head{display:grid;gap:10px}.soft{color:var(--soft)}.pale{background:var(--pale)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 20px;border-radius:9px;border:1px solid var(--blue);background:var(--blue);color:#fff;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s}
+.btn:hover{background:#1a3fb8;border-color:#1a3fb8}.btn.o{background:#0a1124cc;border-color:#53648f}.btn.o:hover{border-color:#a9bdf5}.btn:disabled{opacity:.6;cursor:wait}
+nav{position:sticky;top:0;z-index:8;background:#fff;border-bottom:1px solid var(--line);padding:10px max(5vw,20px)}
+nav>div{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font:600 19px "Inter Tight",Inter,sans-serif;color:var(--ink);text-decoration:none;letter-spacing:-.01em}.logo svg{width:28px;height:28px}
+.links{display:flex;align-items:center;gap:26px}.links>a:not(.btn){color:var(--soft);text-decoration:none;font-size:15px;font-weight:500;padding:10px 0}.links>a:not(.btn):hover{color:var(--blue)}nav .btn{min-height:44px;padding:6px 16px}
+.menu{display:none;position:relative}.menu summary{list-style:none;width:44px;height:44px;display:grid;place-items:center;cursor:pointer;border:1px solid var(--line);border-radius:9px}.menu summary::-webkit-details-marker{display:none}.menu summary svg{width:20px}.menu div{position:absolute;right:0;top:52px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;width:210px;box-shadow:0 12px 30px #0f172a26}.menu div a{display:block;padding:11px 14px;color:var(--ink);text-decoration:none;border-radius:8px}.menu div a:hover{background:var(--pale)}
+#hero{position:relative;background:var(--deep);color:#fff;overflow:hidden}#hero canvas{position:absolute;inset:0;width:100%;height:100%}
+#hero .band{position:relative}#hero .in{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:52px;align-items:center}
+#hero .t{display:grid;gap:18px}#hero p{color:#c6d0e8;font-size:17px}.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+#hero figure{margin:0}#hero figure svg{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 24px 60px #0008}figcaption{color:#a5b2d0;font-size:13px;margin-top:10px}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);max-width:1120px;margin:auto;gap:20px}.figs b{display:block;font:600 28px/1.2 "Inter Tight",Inter,sans-serif}.figs div{color:var(--soft);font-size:15px}.figs b{color:var(--ink)}
+.svc{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}.svc div{grid-column:span 2;border:1px solid var(--line);border-radius:12px;padding:22px;display:grid;gap:8px;align-content:start;transition:border-color .2s}.svc div:nth-child(n+4){grid-column:span 3}.svc div:hover{border-color:var(--blue)}.svc p,.feat p,.steps p,.stack p{font-size:15px}.svc svg{width:28px;height:28px;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button{min-height:44px;padding:6px 16px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}.tabs button:hover{border-color:var(--blue)}.tabs [aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}.feat article{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.feat svg{display:block;width:100%;height:auto;background:#e8eefc}.feat .t{padding:18px 20px 22px;display:grid;gap:6px}
+.lead{background:var(--blue);color:#fff}.lead .in{grid-template-columns:1fr 1fr;align-items:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}.steps svg{width:100%;height:44px;display:block;margin-bottom:10px}
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:22px 36px}.stack div{border-top:1px solid var(--line);padding-top:14px}.stack h3{font-size:16px;margin-bottom:3px}
+.split{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px 56px;align-items:start}
+details.q{border-bottom:1px solid var(--line)}.q summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;gap:20px}.q summary::-webkit-details-marker{display:none}.q summary::after{content:"+";color:var(--blue);font-size:22px;line-height:1.1}.q[open] summary::after{content:"\2212"}.q p{padding-bottom:18px;color:var(--soft)}
+#contact{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:18px}#contact li{display:flex;gap:14px;align-items:flex-start}#contact svg{flex:none;width:42px;height:42px;padding:10px;border-radius:10px;background:#e3eafd;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linejoin:round}#contact b{display:block;font-size:14px;color:var(--soft);font-weight:500}#contact a{color:var(--ink);font-weight:600;text-decoration:none}#contact a:hover{color:var(--blue)}
+form{display:grid;gap:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px)}.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}fieldset{border:0;margin:0;padding:0}legend,label.l{font-weight:600;font-size:15px;margin-bottom:6px;padding:0;display:block}legend{margin-bottom:10px}
+textarea,.f input{width:100%;border-radius:9px;border:1px solid #8792a8;background:#fff;color:var(--ink);font:16px/1.5 Inter,sans-serif;padding:10px 12px}.f input{min-height:46px}textarea{min-height:110px;display:block}::placeholder{color:#667085}[aria-invalid=true]{border-color:#c2321a!important}
+.pick{display:flex;flex-wrap:wrap;gap:8px}.pick label{position:relative;display:flex;align-items:center;min-height:44px;padding:4px 14px;border:1px solid #b8c2d6;border-radius:9px;cursor:pointer;font-size:15px}.pick input{position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:pointer}.pick label:has(:checked){background:#e3eafd;border-color:var(--blue);color:#1a3fb8;font-weight:600}.pick label:has(:focus-visible){outline:3px solid #7ea0ff;outline-offset:2px}
+.trap{position:absolute;left:-9999px}#out{background:var(--pale);border-radius:9px;padding:12px 16px;max-width:none}
+footer{background:var(--deep);color:#c6d0e8;font-size:15px}footer .in{grid-template-columns:2fr 1fr 1.4fr}footer .logo,footer a:hover{color:#fff}footer a{color:#c6d0e8;text-decoration:none}footer .logo{margin-bottom:12px}footer nav{all:unset;display:grid;gap:6px}
+@media(max-width:860px){.links>a:not(.btn){display:none}.menu{display:block}.links{gap:10px}#hero .in,.lead .in,.split,footer .in{grid-template-columns:1fr}.svc div,.svc div:nth-child(n+4){grid-column:span 6}.figs{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><b>Zentoiq</b><div><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#stacks">Stacks</a><a href="#faq">Questions</a><a class="btn" href="#start">Start a project</a></div></nav>
-<header id="hero"><canvas id="sand" aria-hidden="true"></canvas><div class="band"><div class="in">
-<h1>Zentoiq</h1><p>Calm software for busy companies. We build your apps, automate the work behind them and bring in the customers.</p>
-<div class="cta"><a class="btn" href="#start">Start a project</a><a class="btn o" href="#work">See our work</a></div></div></div></header>
-
-<section class="band" id="services"><div class="in"><div class="two"><h2>One team, from first sketch to first customer</h2><p class="soft">Most companies hire one firm to build and another to sell. We do both, so the product and the marketing pull the same way.</p></div>
-<div class="svc" id="svc"></div></div></section>
-
-<section class="band sand"><div class="in two"><div class="figs"><div><div class="fig">20+</div>projects worked on</div><div><div class="fig">5+</div>clients served</div></div>
-<div style="display:grid;gap:14px"><h2 style="font-size:clamp(27px,3.2vw,38px)">Trusted to lead projects at home and abroad</h2><p>Our development team has built applications for multiple national and international clients, leading the work from planning through to launch.</p></div></div></section>
-
-<section class="band" id="work"><div class="in"><div class="two"><h2>What we build</h2><p class="soft">The kinds of projects we take on. Pictures are illustrations with sample data.</p></div>
-<div class="tabs" id="tabs" role="group" aria-label="Filter projects"></div><div class="feat" id="feat" aria-live="polite"></div></div></section>
-
-<section class="band" id="process" style="background:var(--deep)"><div class="in"><h2>Four stages, no surprises</h2><ol class="steps" id="steps"></ol></div></section>
-
-<section class="band" id="stacks"><div class="in"><div class="two"><h2>The tools we work in</h2><p class="soft">We choose the stack to suit your product, your budget and the people who will look after it.</p></div><div class="stack" id="stack"></div></div></section>
-
-<section class="band" id="faq" style="background:var(--lift)"><div class="in two" style="align-items:start"><h2>Questions we hear first</h2><div id="qs"></div></div></section>
-
-<section class="band" id="start" style="background:linear-gradient(#170d1c,#4a2139)"><div class="in two" style="align-items:start"><div style="display:grid;gap:18px"><h2>Tell us what is taking up your day</h2><p class="soft">Fill in the form and we will use your details to reply about your project.</p>
-<p id="contact"></p></div>
+<nav aria-label="Main"><div><a class="logo" href="#hero"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2450dc"/><path d="M9 10h14L9 22h14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Zentoiq</a><div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#stacks">Technology</a><a href="#faq">Questions</a><a class="btn" href="#start">Contact us</a><details class="menu"><summary aria-label="Menu"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></summary><div><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#stacks">Technology</a><a href="#faq">Questions</a></div></details></div></div></nav>
+<main>
+<header id="hero"><canvas id="dots" aria-hidden="true"></canvas><div class="band"><div class="in"><div class="t"><h1>Software, automation and marketing from one team</h1><p>We build your apps and dashboards, automate the work behind them, and run the campaigns that bring customers in.</p><div class="cta"><a class="btn" href="#start">Start a project</a><a class="btn o" href="#work">See what we build</a></div></div><figure><svg viewBox="0 0 560 340" role="img" aria-label="Illustration of a vendor dashboard with totals, a risk indicator chart and risk levels" font-family="Inter,sans-serif"><rect width="560" height="340" fill="#fff"/><rect width="150" height="340" fill="#16213f"/><text x="24" y="42" font-size="15" fill="#fff" font-weight="600">Dashboard</text><text x="24" y="92" font-size="13" fill="#ffffff" font-weight="600">Overview</text><text x="24" y="126" font-size="13" fill="#a5b2d0" font-weight="400">Vendors</text><text x="24" y="160" font-size="13" fill="#a5b2d0" font-weight="400">Contracts</text><text x="24" y="194" font-size="13" fill="#a5b2d0" font-weight="400">Risk</text><text x="24" y="228" font-size="13" fill="#a5b2d0" font-weight="400">Reports</text><text x="170" y="42" font-size="16" fill="#0f172a" font-weight="600">Vendor overview</text><rect x="170" y="66" width="114" height="72" rx="9" fill="#f3f6fc"/><text x="182" y="90" font-size="12.5" fill="#475269" font-weight="400">Vendors</text><text x="182" y="121" font-size="22" fill="#0f172a" font-weight="600">48</text><rect x="296" y="66" width="114" height="72" rx="9" fill="#f3f6fc"/><text x="308" y="90" font-size="12.5" fill="#475269" font-weight="400">Renewals due</text><text x="308" y="121" font-size="22" fill="#0f172a" font-weight="600">6</text><rect x="422" y="66" width="114" height="72" rx="9" fill="#f3f6fc"/><text x="434" y="90" font-size="12.5" fill="#475269" font-weight="400">KPIs on target</text><text x="434" y="121" font-size="22" fill="#0f172a" font-weight="600">82%</text><text x="170" y="172" font-size="13" fill="#475269" font-weight="400">Risk indicator against limit</text><rect x="186" y="248" width="20" height="52" rx="3" fill="#2f5bea"/><rect x="220" y="232" width="20" height="68" rx="3" fill="#2f5bea"/><rect x="254" y="240" width="20" height="60" rx="3" fill="#2f5bea"/><rect x="288" y="216" width="20" height="84" rx="3" fill="#2f5bea"/><rect x="322" y="224" width="20" height="76" rx="3" fill="#2f5bea"/><rect x="356" y="184" width="20" height="116" rx="3" fill="#d9480f"/><rect x="390" y="208" width="20" height="92" rx="3" fill="#2f5bea"/><path d="M178 204H424" stroke="#0f172a" stroke-width="1.500" stroke-dasharray="5 5"/><path d="M170 300H424" stroke="#dde3ee"/><text x="442" y="172" font-size="13" fill="#475269" font-weight="400">Risk level</text><circle cx="448" cy="206" r="5" fill="#2f5bea"/><text x="462" y="211" font-size="13" fill="#0f172a" font-weight="400">Low: 31</text><circle cx="448" cy="236" r="5" fill="#9db4f5"/><text x="462" y="241" font-size="13" fill="#0f172a" font-weight="400">Medium: 13</text><circle cx="448" cy="266" r="5" fill="#d9480f"/><text x="462" y="271" font-size="13" fill="#0f172a" font-weight="400">High: 4</text></svg><figcaption>Illustration with sample data</figcaption></figure></div></div></header>
+<section style="border-bottom:1px solid var(--line);padding:26px max(5vw,20px)" aria-label="At a glance"><div class="figs"><div><b>20+</b>projects worked on</div><div><b>5+</b>clients served</div><div><b>5</b>services, one team</div><div><b>Florida</b>United States</div></div></section>
+<section class="band" id="services"><div class="in"><div class="head"><h2>What we do</h2><p class="soft">Build the product and market it with the same team.</p></div><div class="svc" id="svc"></div></div></section>
+<section class="band pale" id="work"><div class="in"><div class="head"><h2>What we build</h2><p class="soft">The kinds of projects we take on. Pictures are illustrations with sample data.</p></div><div class="tabs" id="tabs" role="group" aria-label="Filter projects"></div><div class="feat" id="feat" aria-live="polite"></div></div></section>
+<section class="band lead" style="padding-block:44px"><div class="in"><h2>We lead projects for national and international clients</h2><p>Our development team has built applications for multiple clients at home and abroad, leading the work from planning through to launch.</p></div></section>
+<section class="band" id="process"><div class="in"><h2>How a project runs</h2><ol class="steps" id="steps"></ol></div></section>
+<section class="band pale" id="stacks"><div class="in"><div class="head"><h2>Technology and channels</h2><p class="soft">We choose tools to suit your product, your budget and the people who will look after it.</p></div><div class="stack" id="stack"></div></div></section>
+<section class="band" id="faq"><div class="in split"><h2>Common questions</h2><div id="qs"></div></div></section>
+<section class="band pale" id="start"><div class="in split"><div class="head"><h2>Contact us</h2><p class="soft">Tell us what you need. We will use your details to reply about your project.</p><ul id="contact"></ul></div>
 <form id="f" novalidate><div class="f">
 <div><label class="l" for="name">Name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div>
 <div><label class="l" for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="150" required></div>
@@ -87,38 +73,43 @@ footer{background:var(--deep)}footer .in{grid-template-columns:repeat(auto-fit,m
 <div><label class="l" for="msg">Tell us about your project</label><textarea id="msg" name="message" maxlength="3000" required placeholder="For example: track our vendors and flag late renewals"></textarea></div>
 <div class="trap" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
 <div><button class="btn" type="submit" id="send">Send message</button></div><p id="out" role="status" tabindex="-1" hidden></p></form></div></section>
-
-<footer class="band" style="padding-block:44px"><div class="in"><div><b style="font:300 28px Sora,sans-serif">Zentoiq</b></div><div>The Landers LLC<br>Florida, United States</div><div class="soft">Mobile and web apps, SaaS, workflow automation and digital marketing</div></div></footer>
-
+</main>
+<footer class="band" style="padding-block:40px"><div class="in"><div><a class="logo" href="#hero"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2450dc"/><path d="M9 10h14L9 22h14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Zentoiq</a><p>Mobile and web apps, SaaS, workflow automation and digital marketing.</p></div><nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#stacks">Technology</a><a href="#faq">Questions</a></nav><div id="fc" style="display:grid;gap:6px;align-content:start"></div></div></footer>
 <script>
 {
 // Your contact details: fill these in and they appear on the page.
-const CONTACT={email:'',phone:''};
+const CONTACT={email:'',phone:'+92 334 9208745',address:'The Landers LLC, Florida, United States'};
 // Paste your Google Apps Script web app link (ends in /exec) between the quotes.
 const SHEET_URL='https://script.google.com/macros/s/AKfycbxu-8NjY2CnM92XXfWiaV2HSVZMtRxB94VHca4eEQQ429w8lg1ZslboUExoljycLaSuJQ/exec';
 const $=i=>document.getElementById(i);
 const S=[['Mobile apps','iOS, Android and cross-platform apps, from first prototype to store release and updates.'],['Web applications','Business sites, customer portals, online stores and internal tools.'],['SaaS development','Subscription products with billing, user roles, admin panels and APIs.'],['Workflow automation','Connected tools, automatic data entry, approvals, alerts and AI assistants.'],['Digital marketing','Search, paid ads, social, content and email, measured from first click to sale.']];
-$('svc').innerHTML=S.map(s=>`<div><h3>${s[0]}</h3><p class="soft">${s[1]}</p></div>`).join('');
+const si=['M7 2h10v20H7ZM11 18h2', 'M3 4h18v16H3ZM3 9h18', 'M12 3l9 5-9 5-9-5ZM3 12l9 5 9-5M3 16l9 5 9-5', 'M6 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM18 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM18 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM9 11l6-4M9 13l6 4', 'M4 10v4h4l10 5V5L8 10ZM21 10v4'];
+$('svc').innerHTML=S.map((s,i)=>`<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${si[i]}"/></svg><h3>${s[0]}</h3><p class="soft">${s[1]}</p></div>`).join('');
 $('pick').innerHTML=S.concat([['Dashboards']]).map((s,i)=>`<label><input type="checkbox" id="p${i}" value="${s[0]}">${s[0]}</label>`).join('');
-const c={s:'#ffb996',r:'#ff8fa3',m:'#8c5f88',d:'#1f1126',w:'#fbf3f1'};
+const c={s:'#2f5bea',r:'#d9480f',m:'#9db4f5',d:'#ffffff',w:'#0f172a'};
 const R=(x,y,w,h,f,r=6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
 const T=(x,y,t,f=c.w,a='start')=>`<text x="${x}" y="${y}" fill="${f}" font-size="14" text-anchor="${a}" font-family="Inter,sans-serif">${t}</text>`;
 const pic={
-funnel:[['Clicks',330,c.m,c.w],['Visits',250,'#b0708c',c.d],['Leads',175,c.r,c.d],['Qualified',112,c.s,c.d]].map((a,i)=>R(200-a[1]/2,22+i*49,a[1],41,a[2],20)+T(200,48+i*49,a[0],a[3],'middle')).join(''),
-vendor:R(24,20,352,184,c.d,12)+['A','B','C','D'].map((v,i)=>T(42,54+i*40,'Vendor '+v)+R(150,44+i*40,120,10,'#4b3355',5)+R(150,44+i*40,[104,72,114,46][i],10,c.s,5)+T(294,54+i*40,['Low','Medium','Low','High'][i]+' risk',i==3?c.r:'#cdbccb')).join(''),
-bi:R(24,20,206,184,c.d,12)+T(40,46,'KRI against limit')+[50,68,58,88,112,76].map((h,i)=>R(42+i*30,190-h,20,h,i==4?c.r:c.s,3)).join('')+`<path d="M38 92H216" stroke="${c.w}" stroke-width="2" stroke-dasharray="5 5"/>`+R(244,20,132,184,c.d,12)+T(260,46,'KPI on target')+`<circle cx="310" cy="126" r="42" fill="none" stroke="#4b3355" stroke-width="15"/><circle cx="310" cy="126" r="42" fill="none" stroke="${c.s}" stroke-width="15" stroke-dasharray="203 264" transform="rotate(-90 310 126)"/>`,
-app:[[118,34],[208,16]].map(([x,y],k)=>R(x,y,92,230,c.d,16)+R(x+11,y+22,70,54,k?c.r:c.s,8)+R(x+11,y+88,70,10,c.m,5)+R(x+11,y+106,48,10,c.m,5)+R(x+11,y+130,70,30,'#4b3355',8)).join(''),
-saas:R(36,26,328,200,c.d,12)+R(36,26,76,200,'#4b3355',12)+[0,1,2,3].map(i=>R(50,50+i*28,46,9,i?c.m:c.s,4)).join('')+[0,1,2].map(i=>R(128+i*76,46,64,48,[c.s,c.m,c.r][i],8)).join('')+`<path d="M130 188C170 180 190 130 226 146S300 122 346 112" fill="none" stroke="${c.s}" stroke-width="5" stroke-linecap="round"/>`,
-flow:`<path d="M92 112H200M200 112C250 112 240 56 308 56M200 112C250 112 240 168 308 168" fill="none" stroke="${c.s}" stroke-width="4"/>`+[[86,112,'Form'],[200,112,'Check'],[312,56,'CRM'],[312,168,'Invoice']].map((n,i)=>`<circle cx="${n[0]}" cy="${n[1]}" r="38" fill="${[c.r,c.s,c.d,c.d][i]}"/>`+T(n[0],n[1]+5,n[2],i<2?c.d:c.w,'middle')).join('')};
+funnel:[['Clicks',330,'#c9d6fb',c.w],['Visits',250,'#9db4f5',c.w],['Leads',175,'#3f68e6',c.d],['Qualified',112,'#1c3fb8',c.d]].map((a,i)=>R(200-a[1]/2,22+i*49,a[1],41,a[2],20)+T(200,48+i*49,a[0],a[3],'middle')).join(''),
+vendor:R(24,20,352,184,c.d,12)+['A','B','C','D'].map((v,i)=>T(42,54+i*40,'Vendor '+v)+R(150,44+i*40,120,10,'#dfe6f7',5)+R(150,44+i*40,[104,72,114,46][i],10,c.s,5)+T(284,54+i*40,['Low','Medium','Low','High'][i]+' risk',i==3?c.r:'#55607a')).join(''),
+bi:R(24,20,206,184,c.d,12)+T(40,46,'KRI against limit')+[50,68,58,88,112,76].map((h,i)=>R(42+i*30,190-h,20,h,i==4?c.r:c.s,3)).join('')+`<path d="M38 92H216" stroke="${c.w}" stroke-width="2" stroke-dasharray="5 5"/>`+R(244,20,132,184,c.d,12)+T(260,46,'KPI on target')+`<circle cx="310" cy="126" r="42" fill="none" stroke="#dfe6f7" stroke-width="15"/><circle cx="310" cy="126" r="42" fill="none" stroke="${c.s}" stroke-width="15" stroke-dasharray="203 264" transform="rotate(-90 310 126)"/>`,
+app:[[118,34],[208,16]].map(([x,y],k)=>R(x,y,92,230,c.d,16)+R(x+11,y+22,70,54,k?"#1c3fb8":c.s,8)+R(x+11,y+88,70,10,c.m,5)+R(x+11,y+106,48,10,c.m,5)+R(x+11,y+130,70,30,'#dfe6f7',8)).join(''),
+saas:R(36,26,328,200,c.d,12)+R(36,26,76,200,'#dfe6f7',12)+[0,1,2,3].map(i=>R(50,50+i*28,46,9,i?c.m:c.s,4)).join('')+[0,1,2].map(i=>R(128+i*76,46,64,48,[c.s,c.m,"#1c3fb8"][i],8)).join('')+`<path d="M130 188C170 180 190 130 226 146S300 122 346 112" fill="none" stroke="${c.s}" stroke-width="5" stroke-linecap="round"/>`,
+flow:`<path d="M92 112H200M200 112C250 112 240 56 308 56M200 112C250 112 240 168 308 168" fill="none" stroke="${c.s}" stroke-width="4"/>`+[[86,112,'Form'],[200,112,'Check'],[312,56,'CRM'],[312,168,'Invoice']].map((n,i)=>`<circle cx="${n[0]}" cy="${n[1]}" r="38" fill="${['#1c3fb8',c.s,c.d,c.d][i]}"/>`+T(n[0],n[1]+5,n[2],i<2?c.d:c.w,'middle')).join('')};
 const W=[['Marketing','funnel','Lead generation campaigns','Ads and search traffic turned into qualified leads, with landing pages, forms and automatic follow-up.'],['Dashboards','vendor','Vendor management dashboards','Contracts, renewals, performance scores and risk ratings for every vendor in one place.'],['Dashboards','bi','Power BI for KRI and KPI','Management reporting that tracks targets and flags risk indicators as they near their limits.'],['Applications','app','Mobile applications','Customer and staff apps for iOS and Android, connected to the systems you already run.'],['Applications','saas','SaaS platforms','Multi-tenant products with sign-up, billing, roles and an admin panel.'],['Automation','flow','Workflow automation','Data entered once, checked, then passed to every tool that needs it.']];
 const show=k=>{$('tabs').innerHTML=['All','Applications','Dashboards','Automation','Marketing'].map(t=>`<button type="button" aria-pressed="${t==k}">${t}</button>`).join('');$('feat').innerHTML=W.filter(w=>k=='All'||w[0]==k).map(w=>`<article><svg viewBox="0 0 400 224" role="img" aria-label="Illustration: ${w[2]}">${pic[w[1]]}</svg><div class="t"><h3>${w[2]}</h3><p class="soft">${w[3]}</p></div></article>`).join('')};
 show('All');$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){const k=b.textContent;show(k);[...$('tabs').children].find(x=>x.textContent==k).focus()}};
 // each stage: tangled line becoming straight
 const L=['M0 40C20 0 40 78 60 36S84 4 104 44 130 74 150 30 180 8 220 40','M0 40C30 14 50 62 84 38S130 18 156 42 190 48 220 40','M0 40C40 30 70 50 110 40S180 36 220 40','M0 40H220'];
-$('steps').innerHTML=[['Understand','We learn your goals, your users and where the time goes, then agree the scope.'],['Design','Wireframes and a clickable prototype, so you see it before we build it.'],['Build','Short sprints with regular demos. You can steer as it takes shape.'],['Launch and grow','Release, support, then marketing to bring people in.']].map((s,i)=>`<li><svg viewBox="0 0 220 80" preserveAspectRatio="none" aria-hidden="true"><path d="${L[i]}" fill="none" stroke="#ffb996" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><h3>${s[0]}</h3><p class="soft" style="margin-top:8px">${s[1]}</p></li>`).join('');
+$('steps').innerHTML=[['Understand','We learn your goals, your users and where the time goes, then agree the scope.'],['Design','Wireframes and a clickable prototype, so you see it before we build it.'],['Build','Short sprints with regular demos. You can steer as it takes shape.'],['Launch and grow','Release, support, then marketing to bring people in.']].map((s,i)=>`<li><svg viewBox="0 0 220 80" preserveAspectRatio="none" aria-hidden="true"><path d="${L[i]}" fill="none" stroke="#2f5bea" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg><h3>${s[0]}</h3><p class="soft" style="margin-top:4px">${s[1]}</p></li>`).join('');
 $('stack').innerHTML=[['Mobile','Swift, Kotlin, Flutter, React Native'],['Front end','React, Next.js, Vue, Angular, TypeScript, Tailwind CSS'],['Back end','Node.js, Python, Django, Laravel, PHP, .NET, Java, Go'],['Data and reporting','Power BI, PostgreSQL, MySQL, MongoDB, Redis, Firebase, Supabase'],['Cloud','AWS, Azure, Google Cloud, Docker, Kubernetes, GitHub Actions'],['Automation','n8n, Zapier, Make, Power Automate, custom APIs'],['Sites and stores','WordPress, Webflow, Shopify, WooCommerce'],['Search and ads','SEO, Google, Meta, TikTok, LinkedIn and YouTube ads'],['Content and outreach','Social media, copywriting, video, email, SMS, WhatsApp, influencer and affiliate']].map(s=>`<div><h3>${s[0]}</h3><p class="soft">${s[1]}</p></div>`).join('');
-$('qs').innerHTML=[['Can you build and market the same product?','Yes. App, web and SaaS development sit alongside search, ads, social and email, so one team can take a product from idea to customers.'],['Do you work with clients outside the United States?','Yes. We are based in Florida and our team has worked with national and international clients.'],['Can you work with the tools we already have?','Usually. Most automation and dashboard projects connect to existing systems through their APIs or data exports. We check this at the start.'],['What does a project cost?','It depends on scope. Once we understand what you need, we agree the scope and price before building starts.']].map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
-$('contact').textContent=[CONTACT.email,CONTACT.phone,'The Landers LLC, Florida, United States'].filter(Boolean).join(' · ');
+$('qs').innerHTML=[['Can you build and market the same product?','Yes. App, web and SaaS development sit alongside search, ads, social and email, so one team can take a product from idea to customers.'],['Do you work with clients outside the United States?','Yes. We are based in Florida and our team has worked with national and international clients.'],['Can you work with the tools we already have?','Usually. Most automation and dashboard projects connect to existing systems through their APIs or data exports. We check this at the start.'],['What does a project cost?','It depends on scope. Once we understand what you need, we agree the scope and price before building starts.']].map(q=>`<details class="q"><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+const ic={phone:'M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z',email:'M3 5h18v14H3ZM3 6l9 7 9-7',address:'M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21ZM12 12a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5Z'};
+const link={phone:v=>`<a href="tel:${v.replace(/\s/g,'')}">${v}</a>`,email:v=>`<a href="mailto:${v}">${v}</a>`,address:v=>v};
+const rows=[['phone','Phone'],['email','Email'],['address','Address']].filter(k=>CONTACT[k[0]]);
+$('contact').innerHTML=rows.map(([k,l])=>`<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ic[k]}"/></svg><div><b>${l}</b>${link[k](CONTACT[k])}</div></li>`).join('');
+$('fc').innerHTML=rows.map(([k])=>`<div>${link[k](CONTACT[k])}</div>`).join('');
+document.querySelectorAll('.menu a').forEach(a=>a.onclick=()=>{document.querySelector('.menu').open=false});
 const say=x=>{$('out').textContent=x;$('out').hidden=false;$('out').focus()};
 $('f').onsubmit=async e=>{e.preventDefault();const f=$('f');
  for(const [i,x] of [['name','Please enter your name.'],['email','Please enter a valid email address.'],['msg','Please tell us a little about your project.']]){const q=$(i),bad=!q.value.trim()||!q.checkValidity();q.setAttribute('aria-invalid',bad);if(bad){$('out').textContent=x;$('out').hidden=false;q.focus();return}}
@@ -129,27 +120,19 @@ $('f').onsubmit=async e=>{e.preventDefault();const f=$('f');
  catch{say('Sorry, your message could not be confirmed as sent. Your details are still here, so please try again.')}
  $('send').disabled=false;$('send').textContent='Send message'};
 
-// Sand garden: dots stream along raked lines and part around stones and the pointer
-const cv=$('sand'),g=cv.getContext('2d'),hero=$('hero'),mq=matchMedia('(prefers-reduced-motion: reduce)');
+// Hero background: rows of dots drift and part around the pointer
+const cv=$('dots'),g=cv.getContext('2d'),hero=$('hero'),mq=matchMedia('(prefers-reduced-motion: reduce)');
 let w=0,h=0,raf=0,seen=true;const m={x:0,y:0,tx:0,ty:0,a:0,on:0};
-const stones=()=>w<760?[[.74,.84,.17],[.2,.95,.09]]:[[.73,.66,.125],[.9,.84,.06],[.47,.87,.05]];
 const draw=t=>{
  g.clearRect(0,0,w,h);m.x+=(m.tx-m.x)*.12;m.y+=(m.ty-m.y)*.12;m.a+=(m.on-m.a)*.07;
- const st=stones().map(s=>({x:s[0]*w,y:s[1]*h,r:s[2]*w,k:.62})),all=m.a>.01?[...st,{x:m.x,y:m.y,r:Math.min(95,w*.16)*m.a,k:.6}]:st;
- const top=h*(w<760?.56:.3),gap=w<760?11:13;let n=0;
- for(let y0=top;y0<h+30;y0+=gap*(.55+.75*(y0-top)/(h-top)),n++){
-  const d=(y0-top)/(h-top),sp=9+d*5,sz=1+d*1.7,off=(t*(.008+d*.018)+n*3.7)%sp;
-  g.fillStyle=`rgb(255,${143+d*44|0},${163-d*14|0})`;
-  for(let x=off-sp;x<w+sp;x+=sp){
-   let dy=Math.sin(x*.006+n*.22+t*.00035)*4*(.4+d),lit=0;
-   for(const s of all){const X=(x-s.x)/(s.r*1.25),e=Math.exp(-X*X),v=y0-s.y,R=s.r*s.k*1.16;const q=Math.sqrt(v*v+R*R*e);dy+=(v<0?-1:1)*(q-Math.abs(v))*Math.exp(-Math.abs(v)/(s.r*1.5));lit=Math.max(lit,e*Math.exp(-Math.abs(v)/s.r))}
-   g.globalAlpha=Math.min(1,.16+d*.34+lit*.5);const z=sz+lit*.9;g.fillRect(x,y0+dy,z,z);
+ const R=Math.max(1,110*m.a);let n=0;g.fillStyle='#7ea0ff';
+ for(let y0=0;y0<h+20;y0+=17,n++){const off=(t*.012+n*5.3)%17;
+  for(let x=off-17;x<w+17;x+=17){
+   let y=y0+Math.sin(x*.007+n*.24+t*.0004)*7,lit=0;
+   if(m.a>.01){const X=(x-m.x)/(R*1.2),e=Math.exp(-X*X),v=y-m.y,q=Math.sqrt(v*v+R*R*.5*e);lit=e*Math.exp(-Math.abs(v)/R)*m.a;y+=(v<0?-1:1)*(q-Math.abs(v))*Math.exp(-Math.abs(v)/(R*1.3))}
+   g.globalAlpha=.13+.13*Math.sin(x*.004-n*.12+t*.0003)**2+lit*.6;const z=1.5+lit*1.3;g.fillRect(x,y,z,z);
   }}
  g.globalAlpha=1;
- for(const s of st){const ry=s.r*s.k;
-  g.fillStyle='#0f081399';g.beginPath();g.ellipse(s.x+s.r*.16,s.y+ry*.3,s.r*1.04,ry*.86,0,0,7);g.fill();
-  const G=g.createLinearGradient(s.x-s.r*.6,s.y-ry,s.x+s.r*.5,s.y+ry);G.addColorStop(0,'#a8657e');G.addColorStop(.42,'#54304f');G.addColorStop(1,'#1c0f23');
-  g.fillStyle=G;g.beginPath();g.moveTo(s.x-s.r,s.y+ry*.2);g.bezierCurveTo(s.x-s.r*1.02,s.y-ry*.75,s.x-s.r*.4,s.y-ry*1.08,s.x+s.r*.08,s.y-ry);g.bezierCurveTo(s.x+s.r*.7,s.y-ry*.92,s.x+s.r*1.05,s.y-ry*.3,s.x+s.r,s.y+ry*.25);g.bezierCurveTo(s.x+s.r*.9,s.y+ry,s.x-s.r*.9,s.y+ry,s.x-s.r,s.y+ry*.2);g.fill();}
 };
 const loop=t=>{if(seen)draw(t);raf=requestAnimationFrame(loop)};
 const go=()=>{cancelAnimationFrame(raf);mq.matches?draw(0):raf=requestAnimationFrame(loop)};
