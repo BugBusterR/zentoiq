@@ -1,0 +1,50 @@
+// Zentoiq contact form -> Google Sheet
+// Paste into Extensions > Apps Script of the sheet that should receive messages.
+
+const SHEET_NAME = 'Leads';
+const NOTIFY_EMAIL = ''; // optional: your email, to get an alert for each new message
+const HEADERS = ['Date', 'Name', 'Email', 'Phone', 'Company', 'Services', 'Message', 'Status'];
+
+function doPost(e) {
+  const p = (e && e.parameter) || {};
+  if (p.website) return reply({ ok: true }); // hidden box filled in: spam, ignored
+  const get = (key, max) => String(p[key] || '').trim().slice(0, max);
+  const name = get('name', 100), email = get('email', 150), message = get('message', 3000);
+  if (!name || !message || !/^\S+@\S+\.\S+$/.test(email)) return reply({ ok: false });
+
+  // Stops text such as =FORMULA() or +92... from being run as a formula
+  const safe = (v) => (/^[=+\-@\t\r]/.test(v) ? "'" + v : v);
+  const lock = LockService.getScriptLock();
+  try {
+    lock.waitLock(20000);
+    getSheet().appendRow([new Date(), name, email, get('phone', 40), get('company', 120), get('services', 300), message, 'New']
+      .map((v) => (typeof v === 'string' ? safe(v) : v)));
+    SpreadsheetApp.flush();
+  } catch (err) {
+    console.error(err);
+    return reply({ ok: false });
+  } finally {
+    lock.releaseLock();
+  }
+  if (NOTIFY_EMAIL) {
+    try {
+      MailApp.sendEmail(NOTIFY_EMAIL, 'New Zentoiq enquiry', name + '\n' + email + '\n\n' + message);
+    } catch (err) { console.error(err); }
+  }
+  return reply({ ok: true });
+}
+
+function getSheet() {
+  const book = SpreadsheetApp.getActiveSpreadsheet();
+  const sheet = book.getSheetByName(SHEET_NAME) || book.insertSheet(SHEET_NAME);
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(HEADERS);
+    sheet.setFrozenRows(1);
+    sheet.getRange(1, 1, 1, HEADERS.length).setFontWeight('bold');
+  }
+  return sheet;
+}
+
+function reply(data) {
+  return ContentService.createTextOutput(JSON.stringify(data)).setMimeType(ContentService.MimeType.JSON);
+}
